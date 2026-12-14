@@ -361,5 +361,5 @@ jobs:
           import java.io.File
           import java.util.Locale
 
-          // Runs Jarvis in the background: listens for "Hey Jarvis", answers out loud, and runs phone tools.
+          // Runs Jarvis in the background: listens for "jarvis", answers out loud, and runs phone tools.
           class JarvisS
